@@ -12,11 +12,10 @@ export default function Profile() {
 
       <div className="max-w-2xl bg-[#f1f5ff] rounded-lg p-8">
 
-        {/* Profile picture */}
         <div className="flex items-center gap-5 mb-8">
 
           <div className="w-20 h-20 rounded-full bg-orange-300">
-            {/* Your image goes here */}
+
           </div>
 
           <div>
@@ -31,7 +30,6 @@ export default function Profile() {
 
         </div>
 
-        {/* Form */}
         <div className="space-y-5">
 
           <div>

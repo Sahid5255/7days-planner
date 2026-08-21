@@ -113,7 +113,6 @@ export default function NewPlan() {
 
     <div className="flex flex-col md:flex-row items-center justify-between gap-10 md:gap-12">
 
-      {/* LEFT SIDE */}
       <div className="w-full md:w-[48%] max-w-xl">
 
         <h2 className="text-2xl font-bold mb-8">
@@ -137,7 +136,6 @@ export default function NewPlan() {
         </div>
 
 
-        {/* NAME */}
         <div className="flex border border-gray-300 rounded-md overflow-hidden mb-4">
 
           <span className="bg-[#f1f5ff] px-4 py-3 text-sm min-w-[75px] flex items-center">
@@ -158,8 +156,6 @@ export default function NewPlan() {
 
         </div>
 
-
-        {/* PRIORITY */}
         <div className="flex border border-gray-300 rounded-md overflow-hidden mb-4">
 
           <span className="bg-[#f1f5ff] px-4 py-3 text-sm min-w-[75px] flex items-center">
@@ -246,8 +242,6 @@ export default function NewPlan() {
 
       </div>
 
-
-      {/* RIGHT SIDE - IMAGE */}
       <div className="w-full md:w-[48%] flex justify-center">
 
         <img
